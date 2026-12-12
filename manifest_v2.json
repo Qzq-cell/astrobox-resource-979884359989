@@ -1,0 +1,54 @@
+{
+  "item": {
+    "id": "979884359989",
+    "restype": "watchface",
+    "name": "Garden的一天",
+    "description": "《园丁的一天》是一款随真实时间变化的像素表盘。清晨，园丁提着水壶从左侧走进花园，浇过的花逐朵开放，沿途的树冠和小动物也渐渐有了颜色。傍晚园丁离场，月亮升起，萤火虫在花间闪烁。时钟字色和右上角的日月图标随昼夜同步变化。",
+    "preview": [
+      "media/Garden-Preview-0725.png",
+      "media/Garden-Preview-0900.png",
+      "media/Garden-Preview-1350.png",
+      "media/Garden-Preview-1937.png",
+      "media/Garden-Preview-2115.png"
+    ],
+    "icon": "media/task-mxk0tbj73x45x.webp",
+    "cover": "media/task-mxk0qepf2ookl.webp",
+    "author": [
+      {
+        "name": "qzqqzq",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/Garden-Switch-Band10Pro.face",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/Garden-Switch-Band9Pro.face",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/Garden-Switch-Band11.face",
+      "versionCode": 65536
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/Garden-Switch-Band10.face",
+      "versionCode": 65536
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/Garden-Switch-Band9.face",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
